@@ -1,0 +1,11 @@
+Age,Sex,ChestPainType,RestingBP,Cholesterol,FastingBS,RestingECG,MaxHR,ExerciseAngina,Oldpeak,ST_Slope,Prediction_RF,Prediction_LR,Prediction_RF_Label,Prediction_LR_Label
+40,0,0,140,289,0,0,172,0,0.0,0,0,0,No Heart Disease,No Heart Disease
+49,1,1,160,180,0,0,156,0,1.0,1,0,0,No Heart Disease,No Heart Disease
+37,0,0,130,283,0,1,98,0,0.0,0,0,0,No Heart Disease,No Heart Disease
+48,1,2,138,214,0,0,108,1,1.5,1,1,1,Heart Disease,Heart Disease
+54,0,1,150,195,0,0,122,0,0.0,0,0,0,No Heart Disease,No Heart Disease
+39,0,1,120,339,0,0,170,0,0.0,0,0,0,No Heart Disease,No Heart Disease
+45,1,0,130,237,0,0,170,0,0.0,0,0,0,No Heart Disease,No Heart Disease
+54,0,0,110,208,0,0,142,0,0.0,0,0,0,No Heart Disease,No Heart Disease
+37,0,2,140,207,0,0,130,1,1.5,1,1,1,Heart Disease,Heart Disease
+48,1,0,120,284,0,0,120,0,0.0,0,0,0,No Heart Disease,No Heart Disease
